@@ -1,50 +1,81 @@
-# Welcome to your Expo app 👋
+# 📚 Study Mate - React Native App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> Ứng dụng trợ lý học tập với Redux Toolkit, Expo Notifications, và AI Recommendations
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 🚀 Quick Start
 
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Run on iOS
+npm run ios
+
+# Run on Android
+npm run android
+
+# Run on Web
+npm run web
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## ✨ Features
 
-## Learn more
+- ✅ **Dashboard** - Statistics, AI recommendations, session management
+- ✅ **Add/Edit Sessions** - Full CRUD with validation
+- ✅ **Analytics** - Charts và progress tracking
+- ✅ **Planner** - Upcoming sessions với notifications
+- ✅ **AI Recommendations** - Smart study suggestions
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🛠 Tech Stack
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- **Framework:** React Native (Expo)
+- **State:** Redux Toolkit
+- **Storage:** AsyncStorage
+- **Charts:** React Native Chart Kit
+- **Notifications:** Expo Notifications
+- **Navigation:** Expo Router
 
-## Join the community
+## 📖 Full Documentation
 
-Join our community of developers creating universal apps.
+See [DOCUMENTATION.md](./DOCUMENTATION.md) for complete details.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🎯 Project Structure
+
+```
+study-mate/
+├── app/                    # Screens (Expo Router)
+├── store/                  # Redux store & slices
+├── services/               # API, storage, notifications
+├── types/                  # TypeScript interfaces
+└── components/             # Reusable components
+```
+
+## 🌟 Key Highlights
+
+1. **MVVM Architecture** - Clean separation of concerns
+2. **Redux Toolkit** - Type-safe state management
+3. **Smart Caching** - AsyncStorage với offline support
+4. **AI Recommendations** - 3-tier priority algorithm
+5. **Beautiful UI** - Material Design, green theme
+
+## 📱 Screenshots
+
+See [DOCUMENTATION.md#screenshots](./DOCUMENTATION.md#screenshots)
+
+## 🧪 Testing
+
+```bash
+# Run TypeScript check
+npx tsc --noEmit
+
+# Run linter
+npm run lint
+```
+
+## 📄 License
+
+MIT - Educational Project
+
+---
+
+**Made with ❤️ using React Native & Redux Toolkit**
